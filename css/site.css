@@ -36,6 +36,7 @@ ol.flow li::before{content:counter(s);font:750 1.5rem/1.2 Archivo,sans-serif;col
 .state{font-weight:700}.pubs{margin:0;padding:0;list-style:none;display:grid}.pubs li{padding-block:18px;border-top:1px solid var(--line);display:grid;gap:2px}.pubs a{font-weight:700;font-size:1.08rem;line-height:1.35}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:28px 72px}ul.plain{margin:0;padding-left:1.1em;display:grid;gap:8px;max-width:64ch}
 footer{background:var(--ink);color:#fff;padding-block:40px;font-size:.98rem}footer .wrap{display:grid;gap:14px}footer nav{display:flex;flex-wrap:wrap;gap:4px 24px}footer a{padding-block:6px}
+@media(max-width:1180px){.hero{grid-template-columns:minmax(0,1fr)}.hero .say{padding-right:max(5vw,18px);padding-block:clamp(36px,5vw,60px)}.hero figure{min-height:0;aspect-ratio:1800/1240}}
 @media(max-width:900px){.hero,.facts,.split,.soil .wrap{grid-template-columns:minmax(0,1fr)}.hero .say{padding-right:max(5vw,18px)}.hero figure{min-height:0;aspect-ratio:1800/1240}.three{grid-template-columns:minmax(0,1fr)}.people{grid-template-columns:1fr 1fr}.phones img{width:min(236px,42vw);border-width:5px;border-radius:20px}}
 @media(max-width:620px){body{font-size:17px}.person{grid-template-columns:minmax(0,1fr)}.person img{width:170px}.rows>div{grid-template-columns:minmax(0,1fr)}.people h3{font-size:1.12rem}.top nav{margin-left:-7px}.top nav a{padding:10px 7px;font-size:.95rem}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
